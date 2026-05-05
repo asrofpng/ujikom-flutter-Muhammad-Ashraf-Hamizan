@@ -1,6 +1,16 @@
 # flutter_application_1
 
-A new Flutter project.
+# Pokemon App - Ashraf 9E
+
+## Deskripsi
+Aplikasi ini dibuat untuk membantu user mengenal Pokémon dengan mudah. Alhasil, dengan adanya aplikasi ini, para user bisa melihat semua informasi yang berhubungan dengan pokemon tanpa kesusahan untuk mencari informasi dari berbagai browser.
+
+Fitur:
+- List Pokémon
+- Detail Pokémon
+
+## Link Demo
+https://github.com/asrofpng/ujikom-flutter-Muhammad-Ashraf-Hamizan.git
 
 ## Getting Started
 
